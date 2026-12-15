@@ -1,1 +1,1 @@
-# 202612_itwill_oracle99
+# Oracle DBA 양성과정 99기 Python
