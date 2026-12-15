@@ -2,4 +2,4 @@
 
 * Google Colab
 * Python Programming Language
-* [강의동영상](https://www.youtube.com/playlist?list=PLCKwaOYb7S2s)
+* [YouTube](https://www.youtube.com/@jakeoh9987), [강의동영상 재생목록](https://www.youtube.com/playlist?list=PLCKwaOYb7S2s)
